@@ -55,16 +55,17 @@ footer {
     
 }
 
-.contenedor-principal {
+.contenedor-principal h1 {
+    text-align:center
+}
+.contenedor-tarjetas {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: 20px;
     padding: 10px;
-    h1 {
-        text-align: center;
-    }
+
     .producto {
         border: 2px,solid, #ccc;
         border-radius: 10px;
